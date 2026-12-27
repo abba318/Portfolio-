@@ -54,13 +54,27 @@ export const organizationSchema = {
         'Paystack integration',
       ],
       founder: { '@id': `${SITE_URL}/#founder` },
-      contactPoint: {
-        '@type': 'ContactPoint',
-        telephone: '+2348079868108',
-        contactType: 'project enquiries',
-        url: whatsappHref(),
-        availableLanguage: 'English',
-      },
+      contactPoint: [
+        {
+          '@type': 'ContactPoint',
+          telephone: '+2348079868108',
+          contactType: 'project enquiries',
+          url: whatsappHref(),
+          availableLanguage: 'English',
+        },
+        {
+          '@type': 'ContactPoint',
+          email: 'help@horizon5.name.ng',
+          contactType: 'customer support',
+          availableLanguage: 'English',
+        },
+        {
+          '@type': 'ContactPoint',
+          email: 'ceo@horizon5.name.ng',
+          contactType: 'executive enquiries',
+          availableLanguage: 'English',
+        },
+      ],
     },
     {
       '@type': 'Person',
@@ -128,10 +142,10 @@ export const faqs = [
   {
     question: 'How do I request a quote?',
     answer:
-      'Send a WhatsApp message with the kind of site or app you need, the main features, and any budget or timing constraints. Sulaiman will discuss the scope before preparing a quote.',
+      'Send a WhatsApp message or email help@horizon5.name.ng with the kind of site or app you need, the main features, and any budget or timing constraints. Sulaiman will discuss the scope before preparing a quote.',
     link: { href: '/contact', label: 'Contact horizon5.' },
     schemaAnswer:
-      'Send a WhatsApp message with the kind of site or app you need, the main features, and any budget or timing constraints. Sulaiman will discuss the scope before preparing a quote.',
+      'Send a WhatsApp message or email help@horizon5.name.ng with the kind of site or app you need, the main features, and any budget or timing constraints. Sulaiman will discuss the scope before preparing a quote.',
   },
   {
     question: 'Where does horizon5 provide services?',

@@ -2,6 +2,8 @@
 
 horizon5 is a web development and software solutions business based in Minna, Niger State. Sulaiman Mustafa is its Founder and CEO. horizon5 supports projects in Abuja, Lagos, and remotely across all 36 Nigerian states and the Federal Capital Territory.
 
+Contact: help@horizon5.name.ng for support and general enquiries; ceo@horizon5.name.ng for direct messages to Sulaiman Mustafa. WhatsApp: +234 807 986 8108.
+
 The public skills section summarizes Sulaiman's hands-on stack across web, backend, payment, AI, and Android projects: React 19, Next.js 14/15, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Node.js, PostgreSQL, Prisma, Docker Compose, Paystack, Nata API integration, Gemini, Google OAuth, transactional email, Telegram, Kotlin, and Jetpack Compose. The portfolio also uses responsive interface patterns, accessibility basics, technical SEO, GitHub, and Vercel. Sulaiman's GitHub profiles are [abba318](https://github.com/abba318) and [sulaimanmustafa718-wq](https://github.com/sulaimanmustafa718-wq).
 
 The business builds business websites, e-commerce storefronts, restaurant websites, and custom web applications. Project scopes can start with essential pages and features, then add optional work in later phases. The scope and quote are agreed before work begins. Public demos are described as demonstrations; functionality that was not verified is identified on the project pages.

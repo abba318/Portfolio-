@@ -21,6 +21,7 @@ export default function SiteFooter() {
           <a href="https://github.com/abba318" target="_blank" rel="noopener noreferrer">GitHub · abba318</a>
           <a href="https://github.com/sulaimanmustafa718-wq" target="_blank" rel="noopener noreferrer">GitHub · Sulaiman Mustafa</a>
         </nav>
+        <a className="text-link" href="mailto:help@horizon5.name.ng">Email support</a>
         <WhatsAppLink className="text-link">WhatsApp project enquiries</WhatsAppLink>
       </div>
       <div className="footer-bottom">
