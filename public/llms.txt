@@ -1,0 +1,14 @@
+# Web3Horizon MS
+
+Web3Horizon MS is a web development and software solutions business based in Nigeria. Sulaiman Mustafa is the Founder & CEO.
+
+The business builds business websites, e-commerce storefronts, restaurant websites, and custom web applications. Public demos are described as demonstrations; functionality that was not verified is identified on the project pages.
+
+## Public pages
+- [Home](https://horizon5.name.ng/): services, founder introduction, project demos, and buyer FAQs.
+- [About](https://horizon5.name.ng/about): factual information about Web3Horizon MS and Sulaiman Mustafa.
+- [Services](https://horizon5.name.ng/services): deliverables, project process, and quote scope.
+- [Projects](https://horizon5.name.ng/projects): links to the public demos and case studies.
+- [Clothing storefront case study](https://horizon5.name.ng/projects/clothing-store): catalogue, filters, sorting, quick view, and cart controls observed in the demo.
+- [Restaurant website case study](https://horizon5.name.ng/projects/restaurant-website): visible menu and visitor paths, with the menu API status noted.
+- [Contact](https://horizon5.name.ng/contact): WhatsApp project enquiries.

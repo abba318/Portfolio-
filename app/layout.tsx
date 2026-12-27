@@ -1,58 +1,59 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
+import { COMPANY_NAME, SITE_URL, organizationSchema, structuredData } from '@/lib/site';
 
 export const viewport: Viewport = {
-  themeColor: '#090a0f',
+  themeColor: '#0b1116',
   width: 'device-width',
   initialScale: 1,
 };
 
 export const metadata: Metadata = {
-  title: 'Sulaiman Mustafa | Full-Stack Software Developer',
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: 'Web3Horizon MS | Web Development and Software Solutions',
+    template: '%s | Web3Horizon MS',
+  },
   description:
-    'Full-Stack Software Developer Portfolio of Sulaiman Mustafa. Discover scalable web applications, engineering case studies, live production demo of a restaurant ordering platform, skills, and contact.',
-  keywords: [
-    'Sulaiman Mustafa',
-    'Software Developer',
-    'Full-Stack Engineer',
-    'Next.js',
-    'TypeScript',
-    'React',
-    'Node.js',
-    'Web Development',
-    'Portfolio',
-    'Restaurant App',
-  ],
-  authors: [{ name: 'Sulaiman Mustafa', url: 'mailto:sulaimanmustafa718@gmail.com' }],
-  creator: 'Sulaiman Mustafa',
+    'Web3Horizon MS builds business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria. Founder & CEO: Sulaiman Mustafa.',
+  applicationName: COMPANY_NAME,
+  icons: { icon: '/favicon.svg', shortcut: '/favicon.svg' },
+  alternates: { canonical: '/' },
   openGraph: {
-    title: 'Sulaiman Mustafa | Full-Stack Software Developer',
+    title: 'Web3Horizon MS | Web Development and Software Solutions',
     description:
-      'Portfolio of Sulaiman Mustafa. High-performance web apps, scalable APIs, and real-time solutions. Explore the live interactive restaurant platform demo.',
+      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria.',
+    url: SITE_URL,
+    siteName: COMPANY_NAME,
+    locale: 'en_NG',
     type: 'website',
-    locale: 'en_US',
-    siteName: 'Sulaiman Mustafa Portfolio',
+    images: [
+      {
+        url: '/images/clothing-store-demo.webp',
+        width: 1280,
+        height: 640,
+        alt: 'Clothing storefront demo displayed in a browser',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sulaiman Mustafa | Full-Stack Software Developer',
+    title: 'Web3Horizon MS | Web Development and Software Solutions',
     description:
-      'Full-Stack Developer Portfolio showcasing architecture, production web applications, and live interactive demos.',
+      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria.',
+    images: ['/images/clothing-store-demo.webp'],
   },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  robots: { index: true, follow: true },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="dark scroll-smooth">
-      <body className="min-h-screen bg-[#090a0f] text-slate-100 antialiased selection:bg-cyan-500/20 selection:text-cyan-300">
+    <html lang="en">
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: structuredData(organizationSchema) }}
+        />
         {children}
       </body>
     </html>
