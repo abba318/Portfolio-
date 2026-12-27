@@ -4,14 +4,14 @@ import PageFrame from '@/components/PageFrame';
 import WhatsAppLink from '@/components/WhatsAppLink';
 
 export const metadata: Metadata = {
-  title: 'Website and Software Development Services',
+  title: 'Affordable Web Development and Software Services',
   description:
-    'Explore e-commerce storefront, restaurant website, business website, and custom web application development by 5horizon in Nigeria.',
+    'Explore affordable business websites, e-commerce storefronts, restaurant websites, and custom web applications by 5horizon in Nigeria.',
   alternates: { canonical: '/services' },
   openGraph: {
-    title: 'Web Development Services | 5horizon',
+    title: 'Affordable Web Development and Software Services | 5horizon',
     description:
-      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications with scope agreed before work begins.',
+      'Affordable business websites, e-commerce storefronts, restaurant websites, and custom web applications scoped to your goals and budget.',
     url: '/services',
     type: 'website',
   },
@@ -73,9 +73,10 @@ export default function ServicesPage() {
         <p className="eyebrow">Services</p>
         <h1>Web development and software solutions.</h1>
         <p>
-          5horizon scopes each project around its purpose, content, and
-          required features. The details below describe possible deliverables;
-          the final scope is agreed before work starts.
+          5horizon scopes each project around its purpose, content, budget, and
+          required features. Start with the essentials, then add optional work
+          as your business is ready. The scope and quote are agreed before work
+          starts.
         </p>
       </header>
 
@@ -104,13 +105,15 @@ export default function ServicesPage() {
         </ol>
       </section>
 
-      <section className="content-section" aria-labelledby="quote-heading">
-        <h2 id="quote-heading">Scope and quote</h2>
+      <section className="content-section" id="scope-and-quote" aria-labelledby="quote-heading">
+        <h2 id="quote-heading">Affordable scope, clear quote</h2>
         <p>
-          There is no published flat price. Cost depends on the number of pages,
-          custom behaviour, supplied content, and integrations. Share a budget
-          range if you have one; priorities and phases can be discussed before a
-          quote is prepared.
+          Share the budget range you are working with and the main outcome you
+          need. The first release can focus on essential pages and features, with
+          optional work planned for a later phase. Cost depends on the agreed
+          pages, custom behaviour, content, and integrations, so there is no
+          published flat price. You will review the scope and quote before work
+          begins.
         </p>
         <div className="project-detail-actions">
           <WhatsAppLink className="button button-primary">Request a project quote</WhatsAppLink>

@@ -11,12 +11,12 @@ import { demoProjects } from '@/lib/projects';
 export const metadata: Metadata = {
   title: 'Web Development and Software Solutions in Nigeria | 5horizon',
   description:
-    '5horizon builds business websites, e-commerce storefronts, restaurant websites, and custom web applications. Meet Sulaiman Mustafa, Founder & CEO and React developer, and explore live demos.',
+    '5horizon builds budget-conscious business websites, e-commerce storefronts, restaurant websites, and custom web applications. Meet Sulaiman Mustafa and explore live demos.',
   alternates: { canonical: '/' },
   openGraph: {
     title: '5horizon | Web Development and Software Solutions',
     description:
-      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications by 5horizon in Nigeria.',
+      'Budget-conscious business websites, e-commerce storefronts, restaurant websites, and custom web applications by 5horizon in Nigeria.',
     url: '/',
     type: 'website',
   },
@@ -59,7 +59,8 @@ export default function Home() {
                 5horizon builds business websites, e-commerce storefronts,
                 restaurant websites, and custom web applications. Sulaiman
                 Mustafa is the Founder &amp; CEO and a React developer working
-                with Next.js and TypeScript.
+                with Next.js and TypeScript. Projects can start with the
+                features that fit your budget and grow in later phases.
               </p>
               <div className="action-row">
                 <Link className="button button-primary" href="/projects">Explore projects</Link>

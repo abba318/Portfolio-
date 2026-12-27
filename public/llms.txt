@@ -2,9 +2,9 @@
 
 5horizon is a web development and software solutions business based in Nigeria. Sulaiman Mustafa is the Founder & CEO and a React and Next.js developer.
 
-The portfolio stack includes React 19, Next.js 15 App Router, TypeScript, and responsive CSS. The public skill section lists the technologies and work areas shown by the site.
+The public skills section summarizes Sulaiman's hands-on stack across web, backend, payment, AI, and Android projects: React 19, Next.js 14/15, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Node.js, PostgreSQL, Prisma, Docker Compose, Paystack, Nata API integration, Gemini, Google OAuth, transactional email, Telegram, Kotlin, and Jetpack Compose. The portfolio also uses responsive interface patterns, accessibility basics, technical SEO, GitHub, and Vercel.
 
-The business builds business websites, e-commerce storefronts, restaurant websites, and custom web applications. Public demos are described as demonstrations; functionality that was not verified is identified on the project pages.
+The business builds business websites, e-commerce storefronts, restaurant websites, and custom web applications. Project scopes can start with essential pages and features, then add optional work in later phases. The scope and quote are agreed before work begins. Public demos are described as demonstrations; functionality that was not verified is identified on the project pages.
 
 ## Public pages
 - [Home](https://horizon5.name.ng/): services, founder introduction, project demos, and buyer FAQs.

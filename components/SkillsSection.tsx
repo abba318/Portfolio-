@@ -1,57 +1,95 @@
 const skillGroups = [
   {
-    title: 'React development',
+    title: 'Web development',
     items: [
       {
-        name: 'React 19',
-        detail: 'Reusable components for page content, navigation, project cards, and FAQs.',
+        name: 'React 19 and Next.js',
+        detail: 'Reusable interfaces and App Router sites across Next.js 14 and 15 projects.',
       },
       {
-        name: 'Next.js 15 App Router',
-        detail: 'Static public routes, shared layouts, page metadata, and image delivery.',
+        name: 'TypeScript and JavaScript',
+        detail: 'Typed application code, browser interactions, and server-side features.',
       },
       {
-        name: 'TypeScript',
-        detail: 'Typed page components, project data, and site configuration.',
+        name: 'HTML, CSS, and Tailwind CSS',
+        detail: 'Semantic markup, custom styling, and mobile-first layouts.',
       },
     ],
   },
   {
-    title: 'Responsive web interfaces',
+    title: 'Backend and data',
     items: [
       {
-        name: 'HTML and CSS',
-        detail: 'Semantic page structure and responsive layouts for phones, tablets, and desktop.',
+        name: 'Node.js and API routes',
+        detail: 'Server-side application logic, route handlers, and external API connections.',
       },
       {
-        name: 'Accessibility basics',
-        detail: 'Keyboard-friendly navigation, visible focus, labels, and comfortable touch targets.',
+        name: 'PostgreSQL and Prisma',
+        detail: 'Relational data models and database-backed application features.',
+      },
+      {
+        name: 'Docker Compose',
+        detail: 'Local development services for full-stack applications.',
       },
     ],
   },
   {
-    title: 'Technical SEO',
+    title: 'Payments and integrations',
     items: [
       {
-        name: 'Page metadata',
-        detail: 'Unique titles and descriptions, canonical URLs, and Open Graph previews.',
+        name: 'Paystack',
+        detail: 'Checkout, payment verification, wallet funding, and signed webhooks.',
       },
       {
-        name: 'Crawlable site structure',
-        detail: 'XML sitemap, robots.txt, internal links, and JSON-LD for the founder and business.',
+        name: 'Provider APIs',
+        detail: 'Nata fulfilment and status integrations for airtime, data, and exam PINs.',
+      },
+      {
+        name: 'Sign-in and notifications',
+        detail: 'Google OAuth, transactional email, Telegram alerts, and QR-code verification.',
       },
     ],
   },
   {
-    title: 'Business website projects',
+    title: 'AI and automation',
     items: [
       {
-        name: 'E-commerce storefronts',
-        detail: 'The clothing demo shows catalogue browsing, category filters, sorting, quick view, and cart controls.',
+        name: 'Google Gemini API',
+        detail: 'A plan finder and an admin assistant connected to approved app actions.',
       },
       {
-        name: 'Restaurant websites',
-        detail: 'The restaurant demo shows a landing page and menu, reservation, cart, and order paths; its menu API issue is documented.',
+        name: 'Operational workflows',
+        detail: 'Admin tools, reporting, payment reconciliation, and order status updates.',
+      },
+    ],
+  },
+  {
+    title: 'Android development',
+    items: [
+      {
+        name: 'Kotlin and Jetpack Compose',
+        detail: 'Native Android app development, including a radio application project.',
+      },
+    ],
+  },
+  {
+    title: 'Product quality and delivery',
+    items: [
+      {
+        name: 'Business and commerce flows',
+        detail: 'Storefronts, restaurant ordering paths, VTU sales, wallets, and admin dashboards.',
+      },
+      {
+        name: 'Responsive UI and accessibility basics',
+        detail: 'Semantic structure, keyboard navigation, visible focus, and comfortable touch targets.',
+      },
+      {
+        name: 'Technical SEO',
+        detail: 'Page metadata, structured data, internal links, robots.txt, and XML sitemaps.',
+      },
+      {
+        name: 'GitHub and Vercel',
+        detail: 'Source control and production deployment for web projects.',
       },
     ],
   },
@@ -63,9 +101,10 @@ export default function SkillsSection() {
       <div className="container">
         <div className="section-heading">
           <p className="eyebrow">Skills and stack</p>
-          <h2 id="skills-title">React developer with a practical web stack.</h2>
+          <h2 id="skills-title">From business websites to connected applications.</h2>
           <p>
-            Technologies and work areas visible in this portfolio and its public project examples.
+            Hands-on work across web, backend, payment, AI, and Android projects,
+            with a focus on practical features people can use.
           </p>
         </div>
         <div className="skills-grid">

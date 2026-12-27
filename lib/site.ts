@@ -93,6 +93,14 @@ export const faqs = [
       'Send a WhatsApp message with the kind of site or app you need, the main features, and any budget or timing constraints. Sulaiman will discuss the scope before preparing a quote.',
   },
   {
+    question: 'Can you work with a smaller budget?',
+    answer:
+      'Yes. Share the budget range and your top priorities. The first phase can focus on essential pages and features, with optional work planned for later. The scope and quote are agreed before work begins.',
+    link: { href: '/services#scope-and-quote', label: 'See how project scope and quotes are handled.' },
+    schemaAnswer:
+      'Yes. Share the budget range and your top priorities. The first phase can focus on essential pages and features, with optional work planned for later. The scope and quote are agreed before work begins.',
+  },
+  {
     question: 'What information should I provide for a project?',
     answer:
       'Share the business goal, intended users, pages or features, any existing website or domain, and the content or images you already have. A budget range and preferred timing help shape a useful estimate.',

@@ -34,10 +34,11 @@ export default function AboutPage() {
         <h2 id="founder-heading">Sulaiman Mustafa — Founder &amp; CEO</h2>
         <p>
           Sulaiman Mustafa is a React and Next.js developer who leads 5horizon.
-          His current portfolio stack includes React, Next.js, TypeScript, and
-          responsive CSS. Project enquiries start with a
-          direct conversation about the business goal, intended users, required
-          pages, and the features that need to work.
+          His hands-on work spans responsive web interfaces, Node.js and
+          PostgreSQL applications, Paystack payment flows, Gemini integrations,
+          and Kotlin Android development. Project enquiries start with the
+          business goal, intended users, available budget, and the features that
+          need to work.
         </p>
         <Link className="text-link" href="/#skills">View the skill stack →</Link>
       </section>
