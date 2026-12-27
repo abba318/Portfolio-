@@ -4,6 +4,7 @@ import WhatsAppLink from '@/components/WhatsAppLink';
 const links = [
   { href: '/services', label: 'Services' },
   { href: '/projects', label: 'Projects' },
+  { href: '/#skills', label: 'Skills' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ];
@@ -14,10 +15,10 @@ export default function SiteHeader() {
       <Link className="skip-link" href="#main-content">Skip to content</Link>
       <header className="site-header">
         <div className="site-header-inner">
-        <Link className="brand-lockup" href="/" aria-label="Web3Horizon MS home">
-          <span className="brand-mark" aria-hidden="true">WH</span>
+        <Link className="brand-lockup" href="/" aria-label="5horizon home">
+          <span className="brand-mark" aria-hidden="true">5H</span>
           <span className="brand-copy">
-            <span className="brand-name">Web3Horizon MS</span>
+            <span className="brand-name">5horizon</span>
             <span className="brand-subtitle">Web development &amp; software</span>
           </span>
         </Link>
@@ -30,7 +31,7 @@ export default function SiteHeader() {
 
         <WhatsAppLink
           className="button button-whatsapp header-whatsapp"
-          label="Discuss a project with Web3Horizon MS on WhatsApp"
+          label="Discuss a project with 5horizon on WhatsApp"
         >
           Discuss a project
         </WhatsAppLink>
@@ -46,7 +47,7 @@ export default function SiteHeader() {
             ))}
             <WhatsAppLink
               className="button button-whatsapp"
-              label="Discuss a project with Web3Horizon MS on WhatsApp"
+              label="Discuss a project with 5horizon on WhatsApp"
             >
               Discuss a project
             </WhatsAppLink>

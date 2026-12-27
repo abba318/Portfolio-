@@ -4,14 +4,14 @@ import PageFrame from '@/components/PageFrame';
 import WhatsAppLink from '@/components/WhatsAppLink';
 
 export const metadata: Metadata = {
-  title: 'About the Founder',
+  title: 'About Sulaiman Mustafa, React Developer',
   description:
-    'Meet Sulaiman Mustafa, Founder & CEO of Web3Horizon MS, a Nigeria-based web development and software solutions business.',
+    'Meet Sulaiman Mustafa, React and Next.js developer and Founder & CEO of 5horizon, a Nigeria-based web development and software solutions business.',
   alternates: { canonical: '/about' },
   openGraph: {
-    title: 'About Sulaiman Mustafa and Web3Horizon MS',
+    title: 'About Sulaiman Mustafa and 5horizon',
     description:
-      'Web3Horizon MS builds business websites and software. Learn about founder Sulaiman Mustafa and explore the public demos.',
+      '5horizon builds business websites and software. Learn about React developer and founder Sulaiman Mustafa and explore the public demos.',
     url: '/about',
     type: 'profile',
   },
@@ -21,10 +21,10 @@ export default function AboutPage() {
   return (
     <PageFrame>
       <header className="page-intro">
-        <p className="eyebrow">About Web3Horizon MS</p>
+        <p className="eyebrow">About 5horizon</p>
         <h1>A founder-led web development and software business.</h1>
         <p>
-          Web3Horizon MS is based in Nigeria and builds business websites,
+          5horizon is based in Nigeria and builds business websites,
           e-commerce storefronts, restaurant websites, and custom web
           applications.
         </p>
@@ -33,10 +33,13 @@ export default function AboutPage() {
       <section className="content-section" aria-labelledby="founder-heading">
         <h2 id="founder-heading">Sulaiman Mustafa — Founder &amp; CEO</h2>
         <p>
-          Sulaiman Mustafa leads Web3Horizon MS. Project enquiries start with a
+          Sulaiman Mustafa is a React and Next.js developer who leads 5horizon.
+          His current portfolio stack includes React, Next.js, TypeScript, and
+          responsive CSS. Project enquiries start with a
           direct conversation about the business goal, intended users, required
           pages, and the features that need to work.
         </p>
+        <Link className="text-link" href="/#skills">View the skill stack →</Link>
       </section>
 
       <section className="content-section" aria-labelledby="work-heading">

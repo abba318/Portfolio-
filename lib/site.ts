@@ -1,9 +1,9 @@
 export const SITE_URL = 'https://horizon5.name.ng';
-export const COMPANY_NAME = 'Web3Horizon MS';
+export const BRAND_NAME = '5horizon';
 export const FOUNDER_NAME = 'Sulaiman Mustafa';
 export const WHATSAPP_PHONE = '2348079868108';
 export const DEFAULT_WHATSAPP_MESSAGE =
-  'Hello Web3Horizon MS, I would like to discuss a website or software project.';
+  'Hello 5horizon, I would like to discuss a website or software project.';
 
 export function whatsappHref(
   message: string = DEFAULT_WHATSAPP_MESSAGE,
@@ -21,10 +21,10 @@ export const organizationSchema = {
     {
       '@type': 'Organization',
       '@id': `${SITE_URL}/#organization`,
-      name: COMPANY_NAME,
+      name: BRAND_NAME,
       url: SITE_URL,
       description:
-        'Web3Horizon MS is a Nigeria-based web development and software solutions business building business websites, e-commerce storefronts, restaurant websites, and custom web applications.',
+        '5horizon is a Nigeria-based web development and software solutions business building business websites, e-commerce storefronts, restaurant websites, and custom web applications.',
       areaServed: {
         '@type': 'Country',
         name: 'Nigeria',
@@ -42,7 +42,9 @@ export const organizationSchema = {
       '@type': 'Person',
       '@id': `${SITE_URL}/#founder`,
       name: FOUNDER_NAME,
-      jobTitle: 'Founder & CEO',
+      jobTitle: 'Founder & CEO, React and Next.js Developer',
+      description:
+        'Sulaiman Mustafa is the Founder & CEO of 5horizon and a React and Next.js developer working with TypeScript.',
       worksFor: { '@id': `${SITE_URL}/#organization` },
       url: `${SITE_URL}/about`,
     },
@@ -50,7 +52,7 @@ export const organizationSchema = {
       '@type': 'WebSite',
       '@id': `${SITE_URL}/#website`,
       url: SITE_URL,
-      name: COMPANY_NAME,
+      name: BRAND_NAME,
       publisher: { '@id': `${SITE_URL}/#organization` },
       inLanguage: 'en',
     },
@@ -86,7 +88,7 @@ export const faqs = [
     question: 'How do I request a quote?',
     answer:
       'Send a WhatsApp message with the kind of site or app you need, the main features, and any budget or timing constraints. Sulaiman will discuss the scope before preparing a quote.',
-    link: { href: '/contact', label: 'Contact Web3Horizon MS.' },
+    link: { href: '/contact', label: 'Contact 5horizon.' },
     schemaAnswer:
       'Send a WhatsApp message with the kind of site or app you need, the main features, and any budget or timing constraints. Sulaiman will discuss the scope before preparing a quote.',
   },

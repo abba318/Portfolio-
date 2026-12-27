@@ -34,7 +34,7 @@ export default function ProjectCard({ project }: { project: DemoProject }) {
           <WhatsAppLink
             className="text-link"
             message={project.enquiryMessage}
-            label={`Ask Web3Horizon MS about a similar ${project.title} project on WhatsApp`}
+            label={`Ask 5horizon about a similar ${project.title} project on WhatsApp`}
           >
             Enquire about a similar project
           </WhatsAppLink>

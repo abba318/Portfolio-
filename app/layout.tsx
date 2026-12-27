@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
-import { COMPANY_NAME, SITE_URL, organizationSchema, structuredData } from '@/lib/site';
+import { BRAND_NAME, SITE_URL, organizationSchema, structuredData } from '@/lib/site';
 
 export const viewport: Viewport = {
   themeColor: '#0b1116',
@@ -11,20 +11,20 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Web3Horizon MS | Web Development and Software Solutions',
-    template: '%s | Web3Horizon MS',
+    default: '5horizon | Web Development and Software Solutions',
+    template: '%s | 5horizon',
   },
   description:
-    'Web3Horizon MS builds business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria. Founder & CEO: Sulaiman Mustafa.',
-  applicationName: COMPANY_NAME,
+    '5horizon builds business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria. Founder & CEO and React developer: Sulaiman Mustafa.',
+  applicationName: BRAND_NAME,
   icons: { icon: '/favicon.svg', shortcut: '/favicon.svg' },
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'Web3Horizon MS | Web Development and Software Solutions',
+    title: '5horizon | Web Development and Software Solutions',
     description:
-      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria.',
+      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria. Founded by React and Next.js developer Sulaiman Mustafa.',
     url: SITE_URL,
-    siteName: COMPANY_NAME,
+    siteName: BRAND_NAME,
     locale: 'en_NG',
     type: 'website',
     images: [
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Web3Horizon MS | Web Development and Software Solutions',
+    title: '5horizon | Web Development and Software Solutions',
     description:
       'Business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria.',
     images: ['/images/clothing-store-demo.webp'],

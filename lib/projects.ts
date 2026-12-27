@@ -44,7 +44,7 @@ export const demoProjects: DemoProject[] = [
     status:
       'Public interactive demo. It is presented as a storefront demonstration, not as a verified client result. Payment processing, fulfilment, and order operations were not verified.',
     enquiryMessage:
-      'Hello Web3Horizon MS, I would like to discuss an e-commerce storefront similar to the clothing demo.',
+      'Hello 5horizon, I would like to discuss an e-commerce storefront similar to the clothing demo.',
   },
   {
     slug: 'restaurant-website',
@@ -74,7 +74,7 @@ export const demoProjects: DemoProject[] = [
     status:
       'Public demo. During review, the homepage loaded but its /api/menu endpoint returned HTTP 503 and the menu displayed an unavailable state. Menu loading, checkout, payment, reservations, and order management were not verified.',
     enquiryMessage:
-      'Hello Web3Horizon MS, I would like to discuss a restaurant website similar to the restaurant demo.',
+      'Hello 5horizon, I would like to discuss a restaurant website similar to the restaurant demo.',
   },
 ];
 

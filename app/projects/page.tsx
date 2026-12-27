@@ -6,10 +6,10 @@ import { demoProjects } from '@/lib/projects';
 export const metadata: Metadata = {
   title: 'Projects and Live Website Demos',
   description:
-    'Explore the clothing e-commerce storefront and restaurant website demos built by Web3Horizon MS, with verified features and clear demo status.',
+    'Explore the clothing e-commerce storefront and restaurant website demos built by 5horizon, with verified features and clear demo status.',
   alternates: { canonical: '/projects' },
   openGraph: {
-    title: 'Projects and Live Website Demos | Web3Horizon MS',
+    title: 'Projects and Live Website Demos | 5horizon',
     description:
       'Read the case studies and open the live clothing storefront and restaurant website demos.',
     url: '/projects',

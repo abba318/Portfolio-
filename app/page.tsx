@@ -2,20 +2,21 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import FAQSection from '@/components/FAQSection';
 import ProjectCard from '@/components/ProjectCard';
+import SkillsSection from '@/components/SkillsSection';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import { demoProjects } from '@/lib/projects';
 
 export const metadata: Metadata = {
-  title: 'Web Development and Software Solutions in Nigeria | Web3Horizon MS',
+  title: 'Web Development and Software Solutions in Nigeria | 5horizon',
   description:
-    'Web3Horizon MS builds business websites, e-commerce storefronts, restaurant websites, and custom web applications. Meet Sulaiman Mustafa, Founder & CEO, and explore live demos.',
+    '5horizon builds business websites, e-commerce storefronts, restaurant websites, and custom web applications. Meet Sulaiman Mustafa, Founder & CEO and React developer, and explore live demos.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'Web3Horizon MS | Web Development and Software Solutions',
+    title: '5horizon | Web Development and Software Solutions',
     description:
-      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications by Web3Horizon MS in Nigeria.',
+      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications by 5horizon in Nigeria.',
     url: '/',
     type: 'website',
   },
@@ -52,12 +53,13 @@ export default function Home() {
         <section className="hero-section">
           <div className="container hero-layout">
             <div className="hero-copy">
-              <p className="eyebrow">Web3Horizon MS · Nigeria</p>
+              <p className="eyebrow">5horizon · Nigeria</p>
               <h1>Websites and software built around your business.</h1>
               <p className="hero-lede">
-                Web3Horizon MS builds business websites, e-commerce storefronts,
+                5horizon builds business websites, e-commerce storefronts,
                 restaurant websites, and custom web applications. Sulaiman
-                Mustafa is the Founder &amp; CEO.
+                Mustafa is the Founder &amp; CEO and a React developer working
+                with Next.js and TypeScript.
               </p>
               <div className="action-row">
                 <Link className="button button-primary" href="/projects">Explore projects</Link>
@@ -67,7 +69,7 @@ export default function Home() {
               </div>
               <p className="hero-location">Based in Nigeria · Direct project enquiries on WhatsApp</p>
             </div>
-            <aside className="hero-index" aria-label="Web3Horizon MS at a glance">
+            <aside className="hero-index" aria-label="5horizon at a glance">
               <p className="eyebrow">What we build</p>
               <ul>
                 <li>Business websites</li>
@@ -78,6 +80,7 @@ export default function Home() {
               <div className="hero-founder">
                 <span>Founder &amp; CEO</span>
                 <strong>Sulaiman Mustafa</strong>
+                <span>React &amp; Next.js Developer</span>
               </div>
             </aside>
           </div>
@@ -121,18 +124,21 @@ export default function Home() {
           </div>
         </section>
 
+        <SkillsSection />
+
         <section className="section founder-section" aria-labelledby="founder-title">
           <div className="container founder-layout">
             <div>
               <p className="eyebrow">Founder</p>
               <h2 id="founder-title">Sulaiman Mustafa</h2>
-              <p className="founder-role">Founder &amp; CEO, Web3Horizon MS</p>
+              <p className="founder-role">Founder &amp; CEO · React &amp; Next.js Developer</p>
             </div>
             <div className="founder-copy">
               <p>
-                Web3Horizon MS is a web development and software solutions
+                5horizon is a web development and software solutions
                 business based in Nigeria. Sulaiman leads project conversations
-                and works with clients to define what needs to be built.
+                and works with clients to define what needs to be built. His
+                frontend stack includes React, Next.js, and TypeScript.
               </p>
               <Link className="text-link" href="/about">More about the founder and business →</Link>
             </div>

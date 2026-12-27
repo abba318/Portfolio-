@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     'Case study of a restaurant website demo with a landing page, menu search controls, and visible cart, reservation, and order-tracking paths.',
   alternates: { canonical: '/projects/restaurant-website' },
   openGraph: {
-    title: 'Restaurant Website Demo | Web3Horizon MS',
+    title: 'Restaurant Website Demo | 5horizon',
     description:
       'Review the restaurant demo interface and its current menu API status before exploring the live preview.',
     url: '/projects/restaurant-website',

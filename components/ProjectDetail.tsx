@@ -3,7 +3,7 @@ import Link from 'next/link';
 import PageFrame from '@/components/PageFrame';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import type { DemoProject } from '@/lib/projects';
-import { COMPANY_NAME, FOUNDER_NAME, SITE_URL, structuredData } from '@/lib/site';
+import { BRAND_NAME, FOUNDER_NAME, SITE_URL, structuredData } from '@/lib/site';
 
 export default function ProjectDetail({ project }: { project: DemoProject }) {
   const projectUrl = `${SITE_URL}/projects/${project.slug}`;
@@ -73,7 +73,7 @@ export default function ProjectDetail({ project }: { project: DemoProject }) {
           </section>
           <section aria-labelledby="project-role">
             <h2 id="project-role">Role and implementation decisions</h2>
-            <p><strong>Role:</strong> {FOUNDER_NAME} — web development for {COMPANY_NAME}.</p>
+            <p><strong>Role:</strong> {FOUNDER_NAME} — web development for {BRAND_NAME}.</p>
             <ul className="feature-list">
               {project.decisions.map((decision) => <li key={decision}>{decision}</li>)}
             </ul>
@@ -93,7 +93,7 @@ export default function ProjectDetail({ project }: { project: DemoProject }) {
           <WhatsAppLink
             className="button button-secondary"
             message={project.enquiryMessage}
-            label={`Discuss a similar ${project.title} project with Web3Horizon MS on WhatsApp`}
+            label={`Discuss a similar ${project.title} project with 5horizon on WhatsApp`}
           >
             Enquire about a similar project
           </WhatsAppLink>
