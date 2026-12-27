@@ -4,14 +4,14 @@ import PageFrame from '@/components/PageFrame';
 import WhatsAppLink from '@/components/WhatsAppLink';
 
 export const metadata: Metadata = {
-  title: 'About Sulaiman Mustafa, React Developer',
+  title: 'About Sulaiman Mustafa, Founder and CEO',
   description:
-    'Meet Sulaiman Mustafa, React and Next.js developer and Founder & CEO of 5horizon, a Nigeria-based web development and software solutions business.',
+    'Meet Sulaiman Mustafa, Founder and CEO of horizon5 in Minna, Nigeria. Explore his React, Next.js, TypeScript, backend, payment, AI, and Android development experience.',
   alternates: { canonical: '/about' },
   openGraph: {
-    title: 'About Sulaiman Mustafa and 5horizon',
+    title: 'About Sulaiman Mustafa, Founder and CEO of horizon5',
     description:
-      '5horizon builds business websites and software. Learn about React developer and founder Sulaiman Mustafa and explore the public demos.',
+      'Learn about Sulaiman Mustafa, the founder and CEO of horizon5, his technical skills, and the business website and software projects he builds.',
     url: '/about',
     type: 'profile',
   },
@@ -21,26 +21,36 @@ export default function AboutPage() {
   return (
     <PageFrame>
       <header className="page-intro">
-        <p className="eyebrow">About 5horizon</p>
-        <h1>A founder-led web development and software business.</h1>
+        <p className="eyebrow">About the CEO</p>
+        <h1>Sulaiman Mustafa, Founder and CEO of horizon5.</h1>
         <p>
-          5horizon is based in Nigeria and builds business websites,
+          horizon5 is based in Minna, Niger State. It builds business websites,
           e-commerce storefronts, restaurant websites, and custom web
-          applications.
+          applications for businesses in Abuja, Lagos, and across Nigeria.
         </p>
       </header>
 
-      <section className="content-section" aria-labelledby="founder-heading">
+      <section className="content-section" id="founder" aria-labelledby="founder-heading">
         <h2 id="founder-heading">Sulaiman Mustafa — Founder &amp; CEO</h2>
         <p>
-          Sulaiman Mustafa is a React and Next.js developer who leads 5horizon.
-          His hands-on work spans responsive web interfaces, Node.js and
-          PostgreSQL applications, Paystack payment flows, Gemini integrations,
-          and Kotlin Android development. Project enquiries start with the
-          business goal, intended users, available budget, and the features that
-          need to work.
+          Sulaiman leads horizon5 and works directly with businesses to define
+          the goal, audience, budget, and features for each project. His work
+          spans responsive web interfaces, full-stack applications, payment
+          integrations, AI features, and native Android development.
         </p>
-        <Link className="text-link" href="/#skills">View the skill stack →</Link>
+        <ul className="plain-list">
+          <li>Frontend: HTML, CSS, JavaScript, TypeScript, React, Next.js, and Tailwind CSS.</li>
+          <li>Backend and data: Node.js, PostgreSQL, Prisma, and Docker Compose.</li>
+          <li>Payments and integrations: Paystack, Nata APIs, Google sign-in, email, and Telegram.</li>
+          <li>AI and Android: Google Gemini API, Kotlin, and Jetpack Compose.</li>
+          <li>Delivery: responsive UI, accessibility basics, technical SEO, GitHub, and Vercel.</li>
+        </ul>
+        <p className="content-follow-up">
+          GitHub profiles:{' '}
+          <a className="text-link" href="https://github.com/abba318" target="_blank" rel="noopener noreferrer">abba318</a>
+          {' · '}
+          <a className="text-link" href="https://github.com/sulaimanmustafa718-wq" target="_blank" rel="noopener noreferrer">sulaimanmustafa718-wq</a>
+        </p>
       </section>
 
       <section className="content-section" aria-labelledby="work-heading">
@@ -52,8 +62,8 @@ export default function AboutPage() {
           <li>Custom web applications planned around a defined business workflow.</li>
         </ul>
         <p className="content-follow-up">
-          The public project pages describe two live demos and note which parts
-          could not be verified during review.
+          The public project pages describe two demos and clearly note the
+          features that could not be verified.
         </p>
         <Link className="text-link" href="/projects">Review the project demos →</Link>
       </section>
@@ -66,6 +76,16 @@ export default function AboutPage() {
           the work. The build is reviewed against that agreed scope before
           launch.
         </p>
+      </section>
+
+      <section className="content-section" aria-labelledby="coverage-heading">
+        <h2 id="coverage-heading">Where horizon5 works</h2>
+        <p>
+          Projects are supported from Minna and remotely across Nigeria,
+          including Abuja, Lagos, and all 36 states and the Federal Capital
+          Territory.
+        </p>
+        <Link className="text-link" href="/service-areas">View service coverage across Nigeria →</Link>
       </section>
 
       <div className="project-detail-actions">

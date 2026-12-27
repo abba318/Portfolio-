@@ -6,10 +6,10 @@ import WhatsAppLink from '@/components/WhatsAppLink';
 export const metadata: Metadata = {
   title: 'Affordable Web Development and Software Services',
   description:
-    'Explore affordable business websites, e-commerce storefronts, restaurant websites, and custom web applications by 5horizon in Nigeria.',
+    'Explore affordable business websites, e-commerce storefronts, restaurant websites, and custom web applications by horizon5 in Nigeria.',
   alternates: { canonical: '/services' },
   openGraph: {
-    title: 'Affordable Web Development and Software Services | 5horizon',
+    title: 'Affordable Web Development and Software Services | horizon5',
     description:
       'Affordable business websites, e-commerce storefronts, restaurant websites, and custom web applications scoped to your goals and budget.',
     url: '/services',
@@ -73,7 +73,7 @@ export default function ServicesPage() {
         <p className="eyebrow">Services</p>
         <h1>Web development and software solutions.</h1>
         <p>
-          5horizon scopes each project around its purpose, content, budget, and
+          horizon5 scopes each project around its purpose, content, budget, and
           required features. Start with the essentials, then add optional work
           as your business is ready. The scope and quote are agreed before work
           starts.

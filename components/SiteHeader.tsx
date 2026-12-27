@@ -7,6 +7,7 @@ const links = [
   { href: '/#skills', label: 'Skills' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
+  { href: '/service-areas', label: 'Coverage' },
 ];
 
 export default function SiteHeader() {
@@ -15,10 +16,10 @@ export default function SiteHeader() {
       <Link className="skip-link" href="#main-content">Skip to content</Link>
       <header className="site-header">
         <div className="site-header-inner">
-        <Link className="brand-lockup" href="/" aria-label="5horizon home">
-          <span className="brand-mark" aria-hidden="true">5H</span>
+        <Link className="brand-lockup" href="/" aria-label="horizon5 home">
+          <span className="brand-mark" aria-hidden="true">H5</span>
           <span className="brand-copy">
-            <span className="brand-name">5horizon</span>
+            <span className="brand-name">horizon5</span>
             <span className="brand-subtitle">Web development &amp; software</span>
           </span>
         </Link>
@@ -31,7 +32,7 @@ export default function SiteHeader() {
 
         <WhatsAppLink
           className="button button-whatsapp header-whatsapp"
-          label="Discuss a project with 5horizon on WhatsApp"
+          label="Discuss a project with horizon5 on WhatsApp"
         >
           Discuss a project
         </WhatsAppLink>
@@ -47,7 +48,7 @@ export default function SiteHeader() {
             ))}
             <WhatsAppLink
               className="button button-whatsapp"
-              label="Discuss a project with 5horizon on WhatsApp"
+              label="Discuss a project with horizon5 on WhatsApp"
             >
               Discuss a project
             </WhatsAppLink>

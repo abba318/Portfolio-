@@ -1,9 +1,9 @@
-export const SITE_URL = 'https://horizon5.name.ng';
-export const BRAND_NAME = '5horizon';
+export const SITE_URL = 'https://www.horizon5.name.ng';
+export const BRAND_NAME = 'horizon5';
 export const FOUNDER_NAME = 'Sulaiman Mustafa';
 export const WHATSAPP_PHONE = '2348079868108';
 export const DEFAULT_WHATSAPP_MESSAGE =
-  'Hello 5horizon, I would like to discuss a website or software project.';
+  'Hello horizon5, I would like to discuss a website or software project.';
 
 export function whatsappHref(
   message: string = DEFAULT_WHATSAPP_MESSAGE,
@@ -19,16 +19,40 @@ export const organizationSchema = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'Organization',
+      '@type': 'ProfessionalService',
       '@id': `${SITE_URL}/#organization`,
       name: BRAND_NAME,
       url: SITE_URL,
       description:
-        '5horizon is a Nigeria-based web development and software solutions business building business websites, e-commerce storefronts, restaurant websites, and custom web applications.',
-      areaServed: {
-        '@type': 'Country',
-        name: 'Nigeria',
+        'horizon5 is a web development and software solutions business based in Minna, Nigeria, building business websites, e-commerce storefronts, restaurant websites, and custom web applications.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Minna',
+        addressRegion: 'Niger State',
+        addressCountry: 'NG',
       },
+      areaServed: [
+        { '@type': 'City', name: 'Minna' },
+        { '@type': 'City', name: 'Abuja' },
+        { '@type': 'City', name: 'Lagos' },
+        { '@type': 'Country', name: 'Nigeria' },
+      ],
+      serviceType: [
+        'Business website development',
+        'E-commerce website development',
+        'Restaurant website development',
+        'Custom web application development',
+      ],
+      knowsAbout: [
+        'Web development',
+        'React',
+        'Next.js',
+        'TypeScript',
+        'Node.js',
+        'PostgreSQL',
+        'E-commerce development',
+        'Paystack integration',
+      ],
       founder: { '@id': `${SITE_URL}/#founder` },
       contactPoint: {
         '@type': 'ContactPoint',
@@ -42,11 +66,27 @@ export const organizationSchema = {
       '@type': 'Person',
       '@id': `${SITE_URL}/#founder`,
       name: FOUNDER_NAME,
-      jobTitle: 'Founder & CEO, React and Next.js Developer',
+      jobTitle: 'Founder and CEO',
       description:
-        'Sulaiman Mustafa is the Founder & CEO of 5horizon and a React and Next.js developer working with TypeScript.',
+        'Sulaiman Mustafa is the Founder and CEO of horizon5, a web developer working with React, Next.js, TypeScript, Node.js, PostgreSQL, Paystack, Gemini, and Kotlin.',
       worksFor: { '@id': `${SITE_URL}/#organization` },
       url: `${SITE_URL}/about`,
+      sameAs: [
+        'https://github.com/abba318',
+        'https://github.com/sulaimanmustafa718-wq',
+      ],
+      knowsAbout: [
+        'React',
+        'Next.js',
+        'TypeScript',
+        'Node.js',
+        'PostgreSQL',
+        'Prisma',
+        'Paystack integration',
+        'Google Gemini API integration',
+        'Kotlin and Jetpack Compose',
+        'Full-stack web development',
+      ],
     },
     {
       '@type': 'WebSite',
@@ -54,6 +94,7 @@ export const organizationSchema = {
       url: SITE_URL,
       name: BRAND_NAME,
       publisher: { '@id': `${SITE_URL}/#organization` },
+      about: { '@id': `${SITE_URL}/#founder` },
       inLanguage: 'en',
     },
   ],
@@ -71,10 +112,10 @@ export const faqs = [
   {
     question: 'Can you build a restaurant website?',
     answer:
-      'Yes. The demo includes a landing page, menu search controls, and links for cart, reservations, and order tracking. Its menu API returned an error during our review, so menu loading and checkout could not be confirmed.',
+      'Yes. The demo includes a landing page, menu search controls, and links for cart, reservations, and order tracking. The menu API returned HTTP 503 during a check on 27 December 2026, so live menu loading and checkout could not be confirmed.',
     link: { href: '/projects/restaurant-website', label: 'Read the restaurant website case study.' },
     schemaAnswer:
-      'Yes. The restaurant demo includes a landing page, menu search controls, and links for cart, reservations, and order tracking. Its menu API returned an error during review, so menu loading and checkout could not be confirmed.',
+      'Yes. The restaurant demo includes a landing page, menu search controls, and links for cart, reservations, and order tracking. The menu API returned HTTP 503 during a check on 27 December 2026, so live menu loading and checkout could not be confirmed.',
   },
   {
     question: 'Can I test a live demo before contacting you?',
@@ -88,9 +129,17 @@ export const faqs = [
     question: 'How do I request a quote?',
     answer:
       'Send a WhatsApp message with the kind of site or app you need, the main features, and any budget or timing constraints. Sulaiman will discuss the scope before preparing a quote.',
-    link: { href: '/contact', label: 'Contact 5horizon.' },
+    link: { href: '/contact', label: 'Contact horizon5.' },
     schemaAnswer:
       'Send a WhatsApp message with the kind of site or app you need, the main features, and any budget or timing constraints. Sulaiman will discuss the scope before preparing a quote.',
+  },
+  {
+    question: 'Where does horizon5 provide services?',
+    answer:
+      'horizon5 is based in Minna, Niger State, and supports projects in Abuja, Lagos, and remotely across all 36 Nigerian states and the Federal Capital Territory.',
+    link: { href: '/service-areas', label: 'View all service areas in Nigeria.' },
+    schemaAnswer:
+      'horizon5 is based in Minna, Niger State, and supports projects in Abuja, Lagos, and remotely across all 36 Nigerian states and the Federal Capital Territory.',
   },
   {
     question: 'Can you work with a smaller budget?',

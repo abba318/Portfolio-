@@ -93,7 +93,7 @@ export default function ProjectDetail({ project }: { project: DemoProject }) {
           <WhatsAppLink
             className="button button-secondary"
             message={project.enquiryMessage}
-            label={`Discuss a similar ${project.title} project with 5horizon on WhatsApp`}
+            label={`Discuss a similar ${project.title} project with horizon5 on WhatsApp`}
           >
             Enquire about a similar project
           </WhatsAppLink>

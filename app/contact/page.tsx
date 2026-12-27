@@ -6,12 +6,12 @@ import WhatsAppLink from '@/components/WhatsAppLink';
 export const metadata: Metadata = {
   title: 'Contact and Project Quotes',
   description:
-    'Contact 5horizon on WhatsApp to discuss a business website, e-commerce storefront, restaurant website, or custom web application.',
+    'Contact horizon5 on WhatsApp to discuss an affordable business website, e-commerce storefront, restaurant website, or custom web application.',
   alternates: { canonical: '/contact' },
   openGraph: {
-    title: 'Contact 5horizon on WhatsApp',
+    title: 'Contact horizon5 on WhatsApp',
     description:
-      'Start a project conversation with Sulaiman Mustafa, Founder & CEO of 5horizon.',
+      'Start a project conversation with Sulaiman Mustafa, Founder and CEO of horizon5.',
     url: '/contact',
     type: 'website',
   },
@@ -25,7 +25,7 @@ export default function ContactPage() {
         <h1>Discuss a website or software project.</h1>
         <p>
           Send a WhatsApp message to Sulaiman Mustafa, Founder &amp; CEO of
-          5horizon. Share what you want to build and the constraints that
+          horizon5. Share what you want to build and the constraints that
           will shape the scope.
         </p>
         <div className="project-detail-actions">
@@ -46,7 +46,7 @@ export default function ContactPage() {
         </article>
         <article className="contact-info-block">
           <h2>Based in</h2>
-          <p>Nigeria. No office address is listed on this site.</p>
+          <p>Minna, Niger State. Project support is available remotely across Nigeria.</p>
         </article>
         <article className="contact-info-block">
           <h2>Before a quote</h2>

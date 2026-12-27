@@ -9,14 +9,14 @@ import WhatsAppLink from '@/components/WhatsAppLink';
 import { demoProjects } from '@/lib/projects';
 
 export const metadata: Metadata = {
-  title: 'Web Development and Software Solutions in Nigeria | 5horizon',
+  title: 'Web Development and Software Solutions in Nigeria | horizon5',
   description:
-    '5horizon builds budget-conscious business websites, e-commerce storefronts, restaurant websites, and custom web applications. Meet Sulaiman Mustafa and explore live demos.',
+    'horizon5 builds budget-conscious business websites, e-commerce storefronts, restaurant websites, and custom web applications. Meet Sulaiman Mustafa and explore live demos.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: '5horizon | Web Development and Software Solutions',
+    title: 'horizon5 | Web Development and Software Solutions',
     description:
-      'Budget-conscious business websites, e-commerce storefronts, restaurant websites, and custom web applications by 5horizon in Nigeria.',
+      'Budget-conscious business websites, e-commerce storefronts, restaurant websites, and custom web applications by horizon5 in Nigeria.',
     url: '/',
     type: 'website',
   },
@@ -53,10 +53,10 @@ export default function Home() {
         <section className="hero-section">
           <div className="container hero-layout">
             <div className="hero-copy">
-              <p className="eyebrow">5horizon · Nigeria</p>
+              <p className="eyebrow">horizon5 · Nigeria</p>
               <h1>Websites and software built around your business.</h1>
               <p className="hero-lede">
-                5horizon builds business websites, e-commerce storefronts,
+                horizon5 builds business websites, e-commerce storefronts,
                 restaurant websites, and custom web applications. Sulaiman
                 Mustafa is the Founder &amp; CEO and a React developer working
                 with Next.js and TypeScript. Projects can start with the
@@ -68,9 +68,9 @@ export default function Home() {
                   Discuss a project on WhatsApp
                 </WhatsAppLink>
               </div>
-              <p className="hero-location">Based in Nigeria · Direct project enquiries on WhatsApp</p>
+              <p className="hero-location">Based in Minna · Serving Abuja, Lagos, and Nigeria remotely</p>
             </div>
-            <aside className="hero-index" aria-label="5horizon at a glance">
+            <aside className="hero-index" aria-label="horizon5 at a glance">
               <p className="eyebrow">What we build</p>
               <ul>
                 <li>Business websites</li>
@@ -127,7 +127,7 @@ export default function Home() {
 
         <SkillsSection />
 
-        <section className="section founder-section" aria-labelledby="founder-title">
+        <section className="section founder-section" id="founder" aria-labelledby="founder-title">
           <div className="container founder-layout">
             <div>
               <p className="eyebrow">Founder</p>
@@ -136,10 +136,11 @@ export default function Home() {
             </div>
             <div className="founder-copy">
               <p>
-                5horizon is a web development and software solutions
-                business based in Nigeria. Sulaiman leads project conversations
-                and works with clients to define what needs to be built. His
-                frontend stack includes React, Next.js, and TypeScript.
+                horizon5 is a web development and software solutions
+                business based in Minna, Niger State. Sulaiman leads project
+                conversations and works with clients to define what needs to be
+                built. His stack includes React, Next.js, TypeScript, Node.js,
+                PostgreSQL, Paystack, Gemini, and Kotlin.
               </p>
               <Link className="text-link" href="/about">More about the founder and business →</Link>
             </div>

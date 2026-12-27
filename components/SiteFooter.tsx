@@ -17,7 +17,9 @@ export default function SiteFooter() {
           <Link href="/#skills">Skills</Link>
           <Link href="/about">About</Link>
           <Link href="/contact">Contact</Link>
-          <a href="https://github.com/abba318" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <Link href="/service-areas">Service areas</Link>
+          <a href="https://github.com/abba318" target="_blank" rel="noopener noreferrer">GitHub · abba318</a>
+          <a href="https://github.com/sulaimanmustafa718-wq" target="_blank" rel="noopener noreferrer">GitHub · Sulaiman Mustafa</a>
         </nav>
         <WhatsAppLink className="text-link">WhatsApp project enquiries</WhatsAppLink>
       </div>

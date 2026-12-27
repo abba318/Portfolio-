@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     'Case study of a clothing storefront demo with a textile catalogue, category filters, sorting, quick-view controls, and a cart count.',
   alternates: { canonical: '/projects/clothing-store' },
   openGraph: {
-    title: 'Clothing E-commerce Storefront Demo | 5horizon',
+  title: 'Clothing E-commerce Storefront Demo | horizon5',
     description:
       'Explore the visible catalogue, filters, sort controls, quick view, and cart behaviour in the clothing storefront demo.',
     url: '/projects/clothing-store',

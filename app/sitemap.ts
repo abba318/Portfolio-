@@ -5,6 +5,7 @@ const publicPaths = [
   '/',
   '/about',
   '/services',
+  '/service-areas',
   '/projects',
   '/projects/clothing-store',
   '/projects/restaurant-website',

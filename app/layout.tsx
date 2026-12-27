@@ -11,18 +11,33 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: '5horizon | Web Development and Software Solutions',
-    template: '%s | 5horizon',
+    default: 'horizon5 | Web Development and Software Solutions',
+    template: '%s | horizon5',
   },
   description:
-    '5horizon builds business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria. Founder & CEO and React developer: Sulaiman Mustafa.',
+    'horizon5 builds affordable business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria. Founder and CEO: Sulaiman Mustafa.',
+  keywords: [
+    'horizon5',
+    'Sulaiman Mustafa',
+    'web developer in Nigeria',
+    'web developer in Minna',
+    'web development in Abuja',
+    'web development in Lagos',
+    'Next.js developer Nigeria',
+    'React developer Nigeria',
+    'e-commerce website Nigeria',
+    'software development Nigeria',
+  ],
+  authors: [{ name: 'Sulaiman Mustafa', url: `${SITE_URL}/about` }],
+  creator: 'Sulaiman Mustafa',
+  publisher: BRAND_NAME,
   applicationName: BRAND_NAME,
   icons: { icon: '/favicon.svg', shortcut: '/favicon.svg' },
   alternates: { canonical: '/' },
   openGraph: {
-    title: '5horizon | Web Development and Software Solutions',
+    title: 'horizon5 | Web Development and Software Solutions',
     description:
-      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria. Founded by React and Next.js developer Sulaiman Mustafa.',
+      'Affordable business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria. Founded by Sulaiman Mustafa.',
     url: SITE_URL,
     siteName: BRAND_NAME,
     locale: 'en_NG',
@@ -38,9 +53,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: '5horizon | Web Development and Software Solutions',
+    title: 'horizon5 | Web Development and Software Solutions',
     description:
-      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria.',
+      'Business websites, e-commerce storefronts, restaurant websites, and custom web applications in Nigeria by Sulaiman Mustafa.',
     images: ['/images/clothing-store-demo.webp'],
   },
   robots: { index: true, follow: true },
