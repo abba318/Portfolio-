@@ -10,6 +10,9 @@ const publicPaths = [
   '/projects/clothing-store',
   '/projects/restaurant-website',
   '/contact',
+  '/terms-of-service',
+  '/privacy-policy',
+  '/refund-returns-policy',
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

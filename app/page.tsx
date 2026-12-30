@@ -103,6 +103,16 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="section section-muted" aria-labelledby="feedback-title">
+          <div className="container">
+            <div className="section-heading">
+              <p className="eyebrow">Customer feedback</p>
+              <h2 id="feedback-title">Feedback from customers</h2>
+              <p>Customer reviews and testimonials are not currently published.</p>
+            </div>
+          </div>
+        </section>
+
         <section className="section section-muted" aria-labelledby="services-title">
           <div className="container">
             <div className="section-heading section-heading-row">
