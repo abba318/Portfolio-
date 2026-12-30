@@ -26,7 +26,8 @@ export default function ProjectsPage() {
         <p>
           These two public demonstrations show storefront and restaurant
           website interfaces. Their case studies distinguish visible controls
-          from features that were not verified.
+          from features that were not verified. Each case study also outlines
+          its technology stack, data handling, and any supplied demo access.
         </p>
       </header>
       <div className="project-grid">

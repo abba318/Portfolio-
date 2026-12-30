@@ -73,6 +73,14 @@ export default function ProjectDetail({ project }: { project: DemoProject }) {
           </section>
           <section aria-labelledby="project-role">
             <h2 id="project-role">Role and implementation decisions</h2>
+            <dl className="project-stack-list">
+              {project.stack.map((item) => (
+                <div key={item.label}>
+                  <dt>{item.label}</dt>
+                  <dd>{item.detail}</dd>
+                </div>
+              ))}
+            </dl>
             <p><strong>Role:</strong> {FOUNDER_NAME} — web development for {BRAND_NAME}.</p>
             <ul className="feature-list">
               {project.decisions.map((decision) => <li key={decision}>{decision}</li>)}
@@ -99,6 +107,24 @@ export default function ProjectDetail({ project }: { project: DemoProject }) {
           </WhatsAppLink>
           <Link className="button button-secondary" href="/services">Explore services</Link>
         </div>
+        {project.testAccess ? (
+          <aside className="demo-access-panel" aria-label="Restaurant demo staff access">
+            <p className="eyebrow">Try the restaurant demo</p>
+            <p>{project.testAccess.note}</p>
+            <a
+              className="text-link"
+              href={new URL(project.testAccess.path, project.demoUrl).toString()}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open staff sign-in ↗
+            </a>
+            <dl className="demo-credentials">
+              <div><dt>Demo email</dt><dd><code>{project.testAccess.email}</code></dd></div>
+              <div><dt>Demo password</dt><dd><code>{project.testAccess.password}</code></dd></div>
+            </dl>
+          </aside>
+        ) : null}
       </article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: structuredData(schema) }} />
     </PageFrame>

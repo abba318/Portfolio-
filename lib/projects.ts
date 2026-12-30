@@ -13,6 +13,8 @@ export type DemoProject = {
   decisions: string[];
   status: string;
   enquiryMessage: string;
+  stack: { label: string; detail: string }[];
+  testAccess?: { path: string; email: string; password: string; note: string };
 };
 
 export const demoProjects: DemoProject[] = [
@@ -40,6 +42,13 @@ export const demoProjects: DemoProject[] = [
       'Product categories and sort choices sit directly above the catalogue so shoppers can narrow the visible items.',
       'The cart count gives immediate feedback when an item is added.',
       'The preview uses a homepage screenshot and opens the live demo in a separate tab instead of embedding the full store.',
+    ],
+    stack: [
+      { label: 'Interface', detail: 'Next.js App Router, React, TypeScript, Tailwind CSS 4, and Lucide React.' },
+      { label: 'Product and browser state', detail: 'The sample catalog, admin session, cart, and wishlist use browser localStorage. Each visitor has a separate local copy; there is no shared catalog database.' },
+      { label: 'AI assistant', detail: 'A Next.js API route uses Google Gemini through the @google/genai SDK when GEMINI_API_KEY is configured. Live AI access was not checked.' },
+      { label: 'Checkout', detail: 'The demo calculates shipping, VAT, discounts, and an order confirmation in the browser. It does not charge a payment method or save an order to a server.' },
+      { label: 'Hosting', detail: 'Deployed on Vercel.' },
     ],
     status:
       'Public interactive demo. It is presented as a storefront demonstration, not as a verified client result. Payment processing, fulfilment, and order operations were not verified.',
@@ -71,8 +80,21 @@ export const demoProjects: DemoProject[] = [
       'The main page leads with menu and order actions before the supporting restaurant information.',
       'The portfolio uses a light screenshot preview and links to the live demo instead of loading a heavy iframe.',
     ],
+    stack: [
+      { label: 'Application', detail: 'Next.js App Router, React, TypeScript, and Tailwind CSS 4.' },
+      { label: 'Database', detail: 'PostgreSQL through node-postgres (pg), configured with DATABASE_URL and connected to Neon in the hosted setup.' },
+      { label: 'Payments', detail: 'Paystack transaction initialization, verification, and webhook handling are implemented server-side.' },
+      { label: 'Email and operations', detail: 'Nodemailer sends Gmail-based notifications; a Telegram bot supports order operations; QR codes are generated with qrcode.' },
+      { label: 'Hosting', detail: 'Deployed on Vercel. The live menu API returned three categories and menu items on 30 December 2026.' },
+    ],
+    testAccess: {
+      path: '/admin',
+      email: 'test@horizon5.name.ng',
+      password: 'TEST123(abc)',
+      note: 'Open Staff Access on the restaurant demo and enter these credentials. This is email-and-password staff sign-in, not Google OAuth.',
+    },
     status:
-      'Public demo. The homepage loaded during review, but its /api/menu endpoint returned HTTP 503 on 27 December 2026. Live menu loading, checkout, payment, reservations, and order management were not verified.',
+      'Public demo. The homepage and /api/menu returned HTTP 200 on 30 December 2026. Checkout, payment completion, reservations, order tracking, and staff sign-in were not independently tested during this update.',
     enquiryMessage:
       'Hello horizon5, I would like to discuss a restaurant website similar to the restaurant demo.',
   },

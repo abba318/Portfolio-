@@ -759,3 +759,16 @@ body {
   .project-card,
   .floating-whatsapp { transition: none; }
 }
+
+.project-stack-list { display: grid; gap: 0.75rem; margin: 0 0 1.25rem; }
+.project-stack-list > div { padding: 0.85rem 0.95rem; border: 1px solid var(--line); border-radius: 0.8rem; background: rgba(15, 25, 32, 0.7); }
+.project-stack-list dt,
+.demo-credentials dt { color: var(--accent); font-size: 0.76rem; font-weight: 750; letter-spacing: 0.04em; text-transform: uppercase; }
+.project-stack-list dd { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.9rem; line-height: 1.6; }
+.demo-access-panel { display: grid; gap: 0.8rem; margin-top: 1.7rem; padding: 1.25rem; border: 1px solid rgba(110, 226, 223, 0.25); border-radius: 1.1rem; background: linear-gradient(145deg, rgba(20, 39, 45, 0.95), rgba(11, 22, 28, 0.96)); }
+.demo-access-panel > p:not(.eyebrow) { color: var(--muted); }
+.demo-access-panel > .text-link { justify-self: start; }
+.demo-credentials { display: grid; gap: 0.7rem; margin: 0; }
+.demo-credentials > div { display: grid; gap: 0.25rem; }
+.demo-credentials dd { margin: 0; }
+.demo-credentials code { color: var(--ink); font-size: 0.94rem; overflow-wrap: anywhere; }
