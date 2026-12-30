@@ -27,7 +27,7 @@ export default function PrivacyPolicyPage() {
       </section>
       <section className="content-section">
         <h2>Cookies, analytics, and website storage</h2>
-        <p>The Horizon5 website does not set or read cookies, use browser storage, or include analytics or advertising trackers. No Paystack checkout or other payment integration is embedded in this website.</p>
+        <p>The Horizon5 website does not set or read cookies, use browser storage, or include analytics or advertising trackers.</p>
       </section>
       <section className="content-section">
         <h2>External services and links</h2>
