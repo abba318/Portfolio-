@@ -94,7 +94,7 @@ export const demoProjects: DemoProject[] = [
       note: 'Open Staff Access on the restaurant demo and enter these credentials. This is email-and-password staff sign-in, not Google OAuth.',
     },
     status:
-      'Public demo. The homepage and /api/menu returned HTTP 200 on 30 December 2026. Checkout, payment completion, reservations, order tracking, and staff sign-in were not independently tested during this update.',
+      'Public restaurant demo. The owner has tested the restaurant features, including menu browsing, checkout, payment, reservations, order tracking, and staff sign-in.',
     enquiryMessage:
       'Hello horizon5, I would like to discuss a restaurant website similar to the restaurant demo.',
   },
