@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { MessageCircle } from 'lucide-react';
 import { BRAND_NAME, FOUNDER_NAME } from '@/lib/site';
 import WhatsAppLink from '@/components/WhatsAppLink';
 
@@ -33,6 +34,13 @@ export default function SiteFooter() {
         <span>© {new Date().getFullYear()} {BRAND_NAME}</span>
         <span>Based in Nigeria</span>
       </div>
+      <WhatsAppLink
+        className="floating-whatsapp"
+        label="Chat with horizon5 on WhatsApp"
+      >
+        <MessageCircle size={20} strokeWidth={2} aria-hidden="true" />
+        <span>WhatsApp</span>
+      </WhatsAppLink>
     </footer>
   );
 }

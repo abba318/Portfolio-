@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import FAQSection from '@/components/FAQSection';
 import ProjectCard from '@/components/ProjectCard';
@@ -7,6 +8,7 @@ import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import { demoProjects } from '@/lib/projects';
+import { AppWindow, Braces, ShoppingBag, UtensilsCrossed } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Web Development and Software Solutions in Nigeria | horizon5',
@@ -27,21 +29,25 @@ const services = [
     title: 'Business websites',
     body: 'Clear, responsive pages for businesses that need to explain what they do and make it easy to get in touch.',
     href: '/services#business-websites',
+    Icon: AppWindow,
   },
   {
     title: 'E-commerce storefronts',
     body: 'Product catalogues, category browsing, cart interfaces, and checkout requirements scoped to the business.',
     href: '/services#e-commerce',
+    Icon: ShoppingBag,
   },
   {
     title: 'Restaurant websites',
     body: 'Restaurant pages that put menus and visitor actions such as reservations or ordering within easy reach.',
     href: '/services#restaurant-websites',
+    Icon: UtensilsCrossed,
   },
   {
     title: 'Custom web applications',
     body: 'Purpose-built browser applications planned around the people, workflows, and integrations involved.',
     href: '/services#web-applications',
+    Icon: Braces,
   },
 ];
 
@@ -51,6 +57,14 @@ export default function Home() {
       <SiteHeader />
       <main id="main-content">
         <section className="hero-section">
+          <Image
+            className="hero-background-image"
+            src="/images/horizon5-hero.jpg"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+          />
           <div className="container hero-layout">
             <div className="hero-copy">
               <p className="eyebrow">horizon5 · Nigeria</p>
@@ -126,7 +140,10 @@ export default function Home() {
             <div className="service-grid">
               {services.map((service, index) => (
                 <article className="service-item" key={service.title}>
-                  <span className="service-number">0{index + 1}</span>
+                  <div className="service-item-topline">
+                    <span className="service-icon" aria-hidden="true"><service.Icon size={21} strokeWidth={1.7} /></span>
+                    <span className="service-number">0{index + 1}</span>
+                  </div>
                   <h3><Link href={service.href}>{service.title}</Link></h3>
                   <p>{service.body}</p>
                 </article>
